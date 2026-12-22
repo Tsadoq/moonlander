@@ -66,7 +66,7 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v')
         run: |
           mkdir dist
-          cp out/moonlander-reva.bin out/moonlander-revb.bin ghostty-mac.conf flash.sh dist/
+          cp out/moonlander-reva.bin out/moonlander-revb.bin ghostty-mac.conf flash.sh layout/*.svg dist/
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: startsWith(github.ref, 'refs/tags/v')
         with:
@@ -87,7 +87,8 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          files=(moonlander-reva.bin moonlander-revb.bin ghostty-mac.conf flash.sh)
+          files=(moonlander-reva.bin moonlander-revb.bin ghostty-mac.conf flash.sh
+              typing.svg navigation.svg symbols.svg accents.svg)
           shasum -a 256 "${files[@]}" >SHA256SUMS
           gh release create "$GITHUB_REF_NAME" "${files[@]}" SHA256SUMS --repo "$GITHUB_REPOSITORY" \
               --verify-tag --title "$GITHUB_REF_NAME" --notes "Built and tested by CI from $GITHUB_SHA."

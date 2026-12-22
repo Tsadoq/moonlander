@@ -45,7 +45,7 @@ Set `QMK_HOME` if ZSA's firmware is somewhere else. A `reva` keyboard has USB pr
 
 ## Releases
 
-A `v*` tag publishes the firmware CI built and tested, with `ghostty-mac.conf`, `flash.sh` and `SHA256SUMS`. To flash one, with `dfu-util` installed:
+A `v*` tag publishes the firmware CI built and tested, with `ghostty-mac.conf`, `flash.sh`, the layer drawings and `SHA256SUMS`. To flash one, with `dfu-util` installed:
 
 ```sh
 gh release download -R Tsadoq/moonlander -p '*' -D moonlander
