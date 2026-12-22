@@ -36,7 +36,8 @@ jobs:
         id: cache
         with:
           path: ~/gits/zsa-qmk-firmware
-          key: zsa-qmk-${{ steps.firmware.outputs.pin }}
+          # This file holds the sparse patterns and the submodule list.
+          key: zsa-qmk-${{ steps.firmware.outputs.pin }}-${{ hashFiles('.github/workflows/check.yml') }}
       # Only what a Moonlander build and the simulator read.
       - name: Check out ZSA's firmware
         if: steps.cache.outputs.cache-hit != 'true'
@@ -55,8 +56,9 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         with:
           path: ~/gits/zsa-qmk-firmware
-          key: zsa-qmk-${{ steps.firmware.outputs.pin }}
-      - run: shellcheck build.sh flash.sh test/run.sh
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+      - run: shellcheck build.sh flash.sh test/run.sh test/flash_test.sh
+      - run: test/flash_test.sh
       - run: ./build.sh
       - run: test/run.sh
       - run: python3 -I layout/build.py && git diff --exit-code layout/

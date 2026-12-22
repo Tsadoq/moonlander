@@ -54,6 +54,8 @@ shasum -a 256 -c SHA256SUMS
 bash flash.sh moonlander-reva.bin
 ```
 
+A `revb` keyboard (USB product id `0x1972`) needs `moonlander-revb.bin` instead.
+
 On Linux, `dfu-util` needs permission to open the keyboard, through [ZSA's udev rules](https://github.com/zsa/wally/wiki/Linux-install) or `sudo`.
 
 ## License
