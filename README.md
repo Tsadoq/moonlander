@@ -38,10 +38,23 @@ git submodule update --init --recursive
 | --- | --- |
 | `./build.sh` | Builds `out/moonlander-reva.bin` and `out/moonlander-revb.bin` |
 | `test/run.sh` | Presses keys in QMK's simulator and checks what each system receives |
-| `./flash.sh` | Flashes the `reva` build from macOS once the keyboard is in reset mode |
+| `./flash.sh [file]` | Flashes the `reva` build, or the file given, from Linux or macOS once the keyboard is in reset mode |
 | `layout/build.py` | Redraws the pictures above and `out/layout.html`, a searchable version |
 
 Set `QMK_HOME` if ZSA's firmware is somewhere else. A `reva` keyboard has USB product id `0x1969`, a `revb` has `0x1972`. Flashing from Oryx replaces this layout.
+
+## Releases
+
+A `v*` tag publishes the firmware CI built and tested, with `ghostty-mac.conf`, `flash.sh` and `SHA256SUMS`. To flash one, with `dfu-util` installed:
+
+```sh
+gh release download -R Tsadoq/moonlander -p '*' -D moonlander
+cd moonlander
+shasum -a 256 -c SHA256SUMS
+bash flash.sh moonlander-reva.bin
+```
+
+On Linux, `dfu-util` needs permission to open the keyboard, through [ZSA's udev rules](https://github.com/zsa/wally/wiki/Linux-install) or `sudo`.
 
 ## License
 
