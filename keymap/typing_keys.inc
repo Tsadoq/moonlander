@@ -1,0 +1,17 @@
+    // Keys that send something different on each system.
+    K_WLEFT,
+    K_WRGHT,
+    K_LSTRT,
+    K_LEND,
+    K_PRINT,
+    // Accented letters, in the order of the table in typing.h.
+    A_AGRV,
+    A_EGRV,
+    A_IGRV,
+    A_OGRV,
+    A_UGRV,
+    A_EACU,
+    A_AUML,
+    A_OUML,
+    A_UUML,
+    A_SZ,

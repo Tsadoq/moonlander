@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1061 477" role="img" aria-label="Symbols and numbers layer"><style>svg{--case:#ccd0da;--key:#fff;--ink:#303446;--none:#dce0e8;--hold:#7287fd;--red:#d20f39;--onred:#fff}
+@media(prefers-color-scheme:dark){svg{--case:#11111b;--key:#313244;--ink:#cdd6f4;--none:#1c1c2a;--hold:#b4befe;--red:#f38ba8;--onred:#1e1e2e}}
+text{fill:var(--ink);font:500 14px system-ui,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.c{font-size:20px;font-weight:600}.s{font-size:12px}.t{text-anchor:start}.t.c{font-size:22px}
+.key{fill:var(--key)}.none{fill:var(--none)}.hold{fill:var(--hold)}.red{fill:var(--red)}.onred{fill:var(--onred)}.onhold{fill:#1e1e2e}</style>
+<rect width="1061" height="477" rx="18" fill="var(--case)"/><text class="t c" x="20" y="36">Symbols and numbers</text>
+<text class="t" x="254.5" y="35">Hold Tab with the right thumb</text>
+<rect class="none" x="18" y="89" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="89" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="123">F1</text>
+<rect class="key" x="142" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="92">F2</text>
+<rect class="key" x="204" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="233" y="92">F3</text>
+<rect class="key" x="266" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="295" y="92">F4</text>
+<rect class="key" x="328" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="357" y="92">F5</text>
+<rect class="none" x="390" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="151" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="151" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="185">&amp;</text>
+<rect class="key" x="142" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="154">!</text>
+<rect class="key" x="204" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="233" y="154">{</text>
+<rect class="key" x="266" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="295" y="154">}</text>
+<rect class="key" x="328" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="357" y="154">&gt;</text>
+<rect class="none" x="390" y="120" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="213" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="213" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="247">=</text>
+<rect class="key" x="142" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="216">-</text>
+<rect class="key" x="204" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="233" y="216">(</text>
+<rect class="key" x="266" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="295" y="216">)</text>
+<rect class="key" x="328" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="357" y="216">&quot;</text>
+<rect class="none" x="390" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="275" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="275" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="309">|</text>
+<rect class="key" x="142" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="278">~</text>
+<rect class="key" x="204" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="233" y="278">[</text>
+<rect class="key" x="266" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="295" y="278">]</text>
+<rect class="key" x="328" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="357" y="278">&lt;</text>
+<rect class="none" x="18" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="80" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="142" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="204" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="266" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="390" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="452" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="58" width="58" height="58" rx="8"/>
+<rect class="key" x="675.2" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="704.2" y="92">F6</text>
+<rect class="key" x="737.2" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="92">F7</text>
+<rect class="key" x="799.2" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="92">F8</text>
+<rect class="key" x="861.2" y="58" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="92">F9</text>
+<rect class="key" x="923.2" y="89" width="58" height="58" rx="8"/>
+<text class="" x="952.2" y="123">F10</text>
+<rect class="key" x="985.2" y="89" width="58" height="58" rx="8"/>
+<text class="" x="1014.2" y="123">F11</text>
+<rect class="none" x="613.2" y="120" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="120" width="58" height="58" rx="8"/>
+<rect class="key" x="737.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="154">7</text>
+<rect class="key" x="799.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="154">8</text>
+<rect class="key" x="861.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="154">9</text>
+<rect class="key" x="923.2" y="151" width="58" height="58" rx="8"/>
+<text class="c" x="952.2" y="185">*</text>
+<rect class="key" x="985.2" y="151" width="58" height="58" rx="8"/>
+<text class="" x="1014.2" y="185">F12</text>
+<rect class="none" x="613.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="182" width="58" height="58" rx="8"/>
+<rect class="key" x="737.2" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="216">4</text>
+<rect class="key" x="799.2" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="216">5</text>
+<rect class="key" x="861.2" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="216">6</text>
+<rect class="key" x="923.2" y="213" width="58" height="58" rx="8"/>
+<text class="c" x="952.2" y="247">+</text>
+<rect class="none" x="985.2" y="213" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="244" width="58" height="58" rx="8"/>
+<rect class="key" x="737.2" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="278">1</text>
+<rect class="key" x="799.2" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="278">2</text>
+<rect class="key" x="861.2" y="244" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="278">3</text>
+<rect class="key" x="923.2" y="275" width="58" height="58" rx="8"/>
+<text class="c" x="952.2" y="309">/</text>
+<rect class="none" x="985.2" y="275" width="58" height="58" rx="8"/>
+<rect class="key" x="737.2" y="306" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="340">0</text>
+<rect class="key" x="799.2" y="306" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="340">,</text>
+<rect class="key" x="861.2" y="306" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="340">.</text>
+<rect class="key" x="923.2" y="337" width="58" height="58" rx="8"/>
+<text class="c" x="952.2" y="371">=</text>
+<rect class="none" x="985.2" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="551.2" y="399" width="58" height="58" rx="8"/>
+<rect class="hold" x="613.2" y="399" width="58" height="58" rx="8"/>
+<text class="onhold" x="642.2" y="424.5">Tab</text>
+<text class="s onhold" x="642.2" y="441.5">hold</text>
+<rect class="none" x="675.2" y="399" width="58" height="58" rx="8"/>
+</svg>

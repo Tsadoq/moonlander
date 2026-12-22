@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Moonlander layout</title>
+<meta name="claude:search" content="Reference picture of a Moonlander split keyboard layout with four layers: typing, symbols, navigation and accents. Search for a character or key to light it up, pick a common vim, window or copy action to see which keys to press, and switch between macOS and Ubuntu. Drawn keyboards in Catppuccin colours. Also: keymap, keyboard cheat sheet, layer map.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eff1f5,#1e1e2e);--case:light-dark(#ccd0da,#11111b);--key:light-dark(#fff,#313244);--edge:light-dark(#acb0be,#181825);
+--ink:light-dark(#303446,#cdd6f4);--soft:light-dark(#5c5f77,#a6adc8);--hold:light-dark(#7287fd,#b4befe);--onhold:light-dark(#1e1e2e,#1e1e2e);
+--hit:light-dark(#fe640b,#fab387);--red:light-dark(#d20f39,#f38ba8);--onred:light-dark(#fff,#1e1e2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Fira Sans',system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:24px 16px 48px}
+h1{font-size:clamp(30px,4vw,40px);line-height:1.05;margin:0}
+h2{font-size:21px;line-height:1.2;margin:0}
+p{margin:0;max-width:70ch}
+.bar{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;margin:16px 0}
+.os{display:flex;gap:6px}
+input,button{font:500 16px 'Fira Sans',system-ui,sans-serif;min-height:44px;padding:8px 14px;border:0;border-radius:9px;background:var(--key);color:var(--ink)}
+input{width:min(100%,290px);box-shadow:inset 0 0 0 1px var(--soft)}
+button{cursor:pointer;text-align:left}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:is(button,input):focus-visible{outline:3px solid var(--hold);outline-offset:2px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:24px;align-items:start}
+.acts{display:flex;flex-direction:column;gap:6px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:4px}
+#say{min-height:3em;margin-bottom:8px}
+.board{background:var(--case);border-radius:18px;padding:14px;margin-bottom:16px}
+.board header{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;margin-bottom:8px}
+.halves{display:flex;flex-wrap:wrap;gap:16px 2%}
+.half{position:relative;flex:1 1 320px;max-width:520px;margin:auto;aspect-ratio:8/6.5}
+.k{position:absolute;width:12.5%;height:15.38%;padding:1.5px}
+.k i{display:flex;flex-direction:column;justify-content:center;align-items:center;height:100%;border-radius:7px;background:var(--key);box-shadow:0 2px 0 var(--edge);font:700 15px/1.05 'JetBrains Mono',monospace;text-align:center;overflow:hidden}
+.k i.w{font:500 12px/1.1 'Fira Sans',sans-serif}
+.k small{font:500 11px/1.1 'Fira Sans',sans-serif;opacity:.85;margin-top:2px}
+.k.none i{opacity:.35;box-shadow:none}
+.k.red i{background:var(--red);color:var(--onred)}
+.k.hold i{background:var(--hold);color:var(--onhold)}
+.k.hit i{background:var(--hit);color:#1e1e2e;opacity:1;box-shadow:0 0 0 3px var(--ink)}
+@media(max-width:980px){.work{grid-template-columns:minmax(0,1fr)}.acts{order:-1;position:static;max-height:none;flex-direction:row;flex-wrap:wrap}.acts h2,#say{width:100%;margin:0}#say{min-height:1.5em}}
+</style>
+</head>
+<body>
+<main>
+<h1>Your Moonlander layout</h1>
+<div class="bar">
+<input id="find" type="search" placeholder="Find a key, like ( or Esc" aria-label="Find a key">
+<div class="os" id="os"></div>
+</div>
+<div class="work">
+<div id="boards"></div>
+<div class="acts"><h2>How do I…</h2><p id="say" aria-live="polite"></p><div id="acts" style="display:contents"></div></div>
+</div>
+</main>
+<script>
+{
+const layers=/*LAYERS*/;
+const info=[['Typing','What you get without holding anything. The small top symbol needs Shift.'],
+['Symbols and numbers','Hold Tab with your right thumb.',['R34','Hold']],
+['Navigation and media','Hold Nav with your left thumb.',['L35','Hold']],
+['Accents','Tap Accent, let go, then press a letter. Add Shift for a capital.',['R7','Tap first']]];
+const shift={'`':'~','1':'!','2':'@','3':'#','4':'$','5':'%','6':'^','7':'&','8':'*','9':'(','0':')','=':'+','\\':'|',';':':',"'":'"',',':'<','.':'>','/':'?'};
+// Same key, different meaning per computer: [Ubuntu, Mac].
+const per={Super:[['Super'],['Super','Ctrl+Opt']],App:[['Ctrl'],['Cmd','Ctrl in Ghostty']],Alt:[['Alt'],['Opt']],Print:[['Print'],['Print','screen']]};
+// [name, layer, keys, how]
+const acts=[
+['Leave insert mode',0,['L14'],'Tap the key left of A.'],
+['Ctrl+D, half a page down',0,['L14','L17'],'Hold the key left of A, press D.'],
+['Move between vim splits',0,['L14','L9','R15'],'Hold the key left of A, press W, let go, then H J K or L.'],
+['Save with :w',0,['L21','R19','L9','R35'],'Shift and ; for the colon, then W, then Enter.'],
+['Type ( )',1,['R34','L17','L18'],'Hold Tab, press D or F.'],
+['Type { }',1,['R34','L10','L11'],'Hold Tab, press E or R.'],
+['Type ->',1,['R34','L16','L12'],'Hold Tab, press S then T.'],
+['Arrow keys',2,['L35','R15','R16','R17','R18'],'Hold Nav, then H J K L. There are also arrows in the bottom right row.'],
+['Jump one word',2,['L35','R8','R11'],'Hold Nav, press Y for back or O for forward.'],
+['Focus the window left',0,['L32','R15'],'Hold the left red key, press H.'],
+['Move the window left',0,['L32','L21','R15'],'Hold the left red key and Shift, press H.'],
+['Go to workspace 3',0,['L32','L3'],'Hold the left red key, press 3.'],
+['Copy in an app',0,['R32','L24'],'Hold the right red key, press C.'],
+['Copy in the terminal',0,['R32','L21','L24'],'Hold the right red key and Shift, press C. Without Shift it stops the program.'],
+['Next browser tab',0,['R32','R34'],'Hold the right red key, tap Tab.'],
+['Type è',3,['R7','L10'],'Tap Accent, then E. On Ubuntu this still needs a keyboard setting.'],
+['Force Mac or Ubuntu mode',2,['L35','R1','R2','R3'],'Hold Nav, press 6 for Mac, 7 for Ubuntu, 8 for automatic.'],
+['Reset mode, for flashing',2,['L35','R6'],'Hold Nav, press the top right key.']];
+let mac=1,act=-1,q='';
+const el=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pos=[],posR=[];
+for(let r=0;r<3;r++)for(let c=0;c<7;c++){pos.push([c,r+(c<2?.5:0)]);posR.push([c+1,r+(c>4?.5:0)])}
+for(let c=0;c<6;c++){pos.push([c,3+(c<2?.5:0)]);posR.push([c+2,3+(c>3?.5:0)])}
+for(let c=0;c<5;c++){pos.push([c,4+(c<2?.5:0)]);posR.push([c+3,4+(c>2?.5:0)])}
+pos.push([5,4.5],[5,5.5],[6,5.5],[7,5.5]);posR.push([1,4.5],[0,5.5],[1,5.5],[2,5.5]);
+function match(words){const s=q.trim().toLowerCase();return s&&words.some(w=>s.length<2?w.toLowerCase()===s:w.toLowerCase().includes(s))}
+function draw(){
+ let found=0;
+ el('boards').innerHTML=info.map(([name,how,h],n)=>'<section class="board"><header><h2>'+name+'</h2><p>'+how+'</p></header><div class="halves">'+['L','R'].map(s=>'<div class="half">'+layers[n][s].map((v,i)=>{
+  const id=s+i,p=(s==='L'?pos:posR)[i];let cls='k',top='',[t,low='']=per[v]?.[mac]||(v.length<2?[v]:v.split('|'));
+  if(!n&&shift[t])top=shift[t];
+  if(h&&h[0]===id){t=layers[0][s][i].split('|')[0];low=h[1];cls+=' hold'}
+  else if(!t)cls+=' none';
+  if(i===32&&!n)cls+=' red';
+  const hit=act<0?t&&match([t,low,top,v]):acts[act][1]===n&&acts[act][2].includes(id);
+  if(hit){cls+=' hit';found++}
+  return `<div class="${cls}" style="left:${p[0]*12.5}%;top:${p[1]/6.5*100}%"><i class="${t.length>2?'w':''}">${top?`<small>${esc(top)}</small>`:''}${esc(t)}${low?`<small>${esc(low)}</small>`:''}</i></div>`}).join('')+'</div>').join('')+'</div></section>').join('');
+ el('say').textContent=act>=0?acts[act][3]:q.trim()?(found?'Lit up in orange.':'No key matches that.'):'Pick one to light up its keys.';
+ el('os').innerHTML=['Ubuntu','Mac'].map((o,i)=>`<button type="button" id="os${i}" aria-pressed="${i===mac}">${o}</button>`).join('');
+ el('acts').innerHTML=acts.map((a,i)=>`<button type="button" id="act${i}" aria-pressed="${i===act}">${esc(a[0])}</button>`).join('');
+ [0,1].forEach(i=>el('os'+i).onclick=()=>{mac=i;draw();el('os'+i).focus()});
+ acts.forEach((a,i)=>el('act'+i).onclick=()=>{act=act===i?-1:i;q=el('find').value='';draw();el('act'+i).focus({preventScroll:true});
+  if(act>=0)document.querySelectorAll('.board')[a[1]].scrollIntoView({block:'nearest'})});
+}
+el('find').oninput=e=>{q=e.target.value;act=-1;draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({mac,act,q}));
+const start=d=>{mac=d?.mac??1;act=d?.act??-1;q=el('find').value=d?.q??'';draw()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1061 477" role="img" aria-label="Accents layer"><style>svg{--case:#ccd0da;--key:#fff;--ink:#303446;--none:#dce0e8;--hold:#7287fd;--red:#d20f39;--onred:#fff}
+@media(prefers-color-scheme:dark){svg{--case:#11111b;--key:#313244;--ink:#cdd6f4;--none:#1c1c2a;--hold:#b4befe;--red:#f38ba8;--onred:#1e1e2e}}
+text{fill:var(--ink);font:500 14px system-ui,'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.c{font-size:20px;font-weight:600}.s{font-size:12px}.t{text-anchor:start}.t.c{font-size:22px}
+.key{fill:var(--key)}.none{fill:var(--none)}.hold{fill:var(--hold)}.red{fill:var(--red)}.onred{fill:var(--onred)}.onhold{fill:#1e1e2e}</style>
+<rect width="1061" height="477" rx="18" fill="var(--case)"/><text class="t c" x="20" y="36">Accents</text>
+<text class="t" x="116.5" y="35">Tap Accent, let go, then press a letter</text>
+<rect class="none" x="18" y="89" width="58" height="58" rx="8"/>
+<rect class="none" x="80" y="89" width="58" height="58" rx="8"/>
+<rect class="none" x="142" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="204" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="266" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="390" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="151" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="151" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="185">ä</text>
+<rect class="key" x="142" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="154">é</text>
+<rect class="key" x="204" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="233" y="154">è</text>
+<rect class="none" x="266" y="120" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="120" width="58" height="58" rx="8"/>
+<rect class="none" x="390" y="120" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="213" width="58" height="58" rx="8"/>
+<rect class="key" x="80" y="213" width="58" height="58" rx="8"/>
+<text class="c" x="109" y="247">à</text>
+<rect class="key" x="142" y="182" width="58" height="58" rx="8"/>
+<text class="c" x="171" y="216">ß</text>
+<rect class="none" x="204" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="266" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="390" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="275" width="58" height="58" rx="8"/>
+<rect class="none" x="80" y="275" width="58" height="58" rx="8"/>
+<rect class="none" x="142" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="204" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="266" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="18" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="80" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="142" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="204" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="266" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="328" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="390" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="452" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="737.2" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="799.2" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="861.2" y="58" width="58" height="58" rx="8"/>
+<rect class="none" x="923.2" y="89" width="58" height="58" rx="8"/>
+<rect class="none" x="985.2" y="89" width="58" height="58" rx="8"/>
+<rect class="hold" x="613.2" y="120" width="58" height="58" rx="8"/>
+<text class="onhold" x="642.2" y="145.5">Accent</text>
+<text class="s onhold" x="642.2" y="162.5">tap first</text>
+<rect class="key" x="675.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="704.2" y="154">ü</text>
+<rect class="key" x="737.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="766.2" y="154">ù</text>
+<rect class="key" x="799.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="828.2" y="154">ì</text>
+<rect class="key" x="861.2" y="120" width="58" height="58" rx="8"/>
+<text class="c" x="890.2" y="154">ò</text>
+<rect class="key" x="923.2" y="151" width="58" height="58" rx="8"/>
+<text class="c" x="952.2" y="185">ö</text>
+<rect class="none" x="985.2" y="151" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="737.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="799.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="861.2" y="182" width="58" height="58" rx="8"/>
+<rect class="none" x="923.2" y="213" width="58" height="58" rx="8"/>
+<rect class="none" x="985.2" y="213" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="737.2" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="799.2" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="861.2" y="244" width="58" height="58" rx="8"/>
+<rect class="none" x="923.2" y="275" width="58" height="58" rx="8"/>
+<rect class="none" x="985.2" y="275" width="58" height="58" rx="8"/>
+<rect class="none" x="737.2" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="799.2" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="861.2" y="306" width="58" height="58" rx="8"/>
+<rect class="none" x="923.2" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="985.2" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="337" width="58" height="58" rx="8"/>
+<rect class="none" x="551.2" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="613.2" y="399" width="58" height="58" rx="8"/>
+<rect class="none" x="675.2" y="399" width="58" height="58" rx="8"/>
+</svg>
